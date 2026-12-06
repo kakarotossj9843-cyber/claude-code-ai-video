@@ -1,0 +1,75 @@
+{
+  "id": "seguridad-celular",
+  "titre": "Protege tu celular y tus cuentas",
+  "langue": "es",
+  "voix": { "nom": "es-MX-DaliaNeural", "debit": "+3%" },
+  "marque": { "nom": "Tips Digitales", "visuel": "icone:bouclier" },
+  "prononcer": { "PIN": "P I N", "Wi-Fi": "wifi", "VPN": "V P N", "2FA": "doble factor" },
+  "phrases": [
+    {
+      "texte": "¿Tu celular sabe más de ti que tu propia familia?",
+      "scene": { "type": "titre", "lignes": ["¿Tu celular", "sabe más de ti", "que tu familia?"], "visuel": "icone:appareil" }
+    },
+    {
+      "texte": "Es tu banco, tu correo, tus fotos y tu identidad, todo en un solo dispositivo."
+    },
+    {
+      "texte": "Protegerlo bien son tres minutos que pueden *salvarte*.",
+      "scene": { "type": "carte", "visuel": "icone:bouclier", "titre": "3 minutos", "texte": "Que pueden salvarte de un robo de identidad", "pilules": ["Fácil", "Urgente"] }
+    },
+    {
+      "texte": "Primero: usa una contraseña *única* en cada cuenta.",
+      "scene": { "type": "etapes", "items": [
+        { "texte": "Contraseña única por cuenta", "detail": "Nunca la misma en dos sitios", "au": "única" },
+        { "texte": "Usa un gestor de contraseñas", "detail": "Él las recuerda por ti" },
+        { "texte": "Activa la verificación en 2 pasos", "detail": "En correo, banco y redes sociales" }
+      ]}
+    },
+    {
+      "texte": "Un gestor de contraseñas las recuerda por ti, sin que tengas que apuntarlas en ningún lado."
+    },
+    {
+      "texte": "Segundo: activa la verificación en *dos pasos* en tus cuentas más importantes.",
+      "scene": { "type": "alerte", "nivel": "ok", "titre": "Verificación en dos pasos", "texte": "Correo + banco + redes sociales" }
+    },
+    {
+      "texte": "Aunque alguien robe tu contraseña, sin ese código adicional no podrá entrar."
+    },
+    {
+      "texte": "Tercero: mantén tu sistema y tus apps siempre *actualizados*.",
+      "scene": { "type": "carte", "visuel": "icone:telechargement", "titre": "Actualizaciones", "texte": "Corrigen vulnerabilidades antes de que las exploten", "pilules": ["Sistema", "Apps"] }
+    },
+    {
+      "texte": "Cuarto: en redes Wi-Fi públicas, *nunca* entres a tu banco ni revises tu correo.",
+      "scene": { "type": "alerte", "nivel": "danger", "titre": "Wi-Fi público = peligro", "texte": "Usa datos móviles o una VPN confiable" }
+    },
+    {
+      "texte": "Quinto: desconfía de mensajes que te piden datos *urgentes*.",
+      "scene": { "type": "carte", "visuel": "icone:oeil", "titre": "Phishing", "texte": "Los bancos nunca piden claves por mensaje o correo", "pilules": ["Verifica siempre"] }
+    },
+    {
+      "texte": "Si dudas, entra directamente a la app oficial, nunca por un enlace recibido."
+    },
+    {
+      "texte": "Sexto: pon un bloqueo de pantalla *fuerte*: huella digital, Face ID o un PIN de seis dígitos.",
+      "scene": { "type": "liste", "titre": "Protege el acceso físico", "items": [
+        { "texte": "Huella digital o Face ID", "visuel": "icone:utilisateur", "au": "huella" },
+        { "texte": "PIN de 6 dígitos mínimo", "visuel": "icone:cadenas", "au": "PIN" },
+        { "texte": "Revisa permisos de apps", "visuel": "icone:cle", "au": "permisos" }
+      ]}
+    },
+    {
+      "texte": "Y revisa qué permisos tienen tus apps: una linterna no necesita acceso a tus contactos."
+    },
+    {
+      "texte": "Tu seguridad digital *empieza hoy*, con un paso a la vez.",
+      "scene": { "type": "citation", "texte": "Un celular seguro es *libertad digital*.", "auteur": "Comparte esto con alguien que lo necesite", "visuel": "icone:bouclier" }
+    }
+  ],
+  "fin": { "texte": "Tips Digitales", "sous": "Protege lo que más importa." },
+  "publication": {
+    "titre": "Protege tu celular en 6 pasos esenciales",
+    "legende": "¿Sabes realmente si tu celular está protegido? Aquí los 6 pasos que nadie te enseñó. #seguridaddigital #ciberseguridad #proteccion #celular #cuentas",
+    "comentario": "¿Cuál de estos pasos ya tienes activado? Comenta el número y te digo si estás protegido."
+  }
+}
